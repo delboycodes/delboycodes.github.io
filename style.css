@@ -195,7 +195,8 @@ h2{
   .skills-grid, .life-grid{grid-template-columns:repeat(2, 1fr);}
 }
 @media (max-width: 420px){
-  .skills-grid, .life-grid{grid-template-columns:repeat(1, 1fr);}
+  .skill-chip{font-size:0.78rem;padding:10px 8px;}
+  .life-chip{font-size:0.8rem;padding:12px 10px;}
 }
 
 /* legacy project-card style (kept for compatibility, currently unused
